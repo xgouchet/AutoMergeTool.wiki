@@ -1,1 +1,2 @@
-ArachneMergeTool is licensed under the Apache License 2.0
+*ArachneMergeTool is licensed under the Apache License 2.0*
+
