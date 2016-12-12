@@ -1,7 +1,6 @@
 # Configuration
 
 
-
 # Usage
 
 ## Command line

@@ -28,7 +28,7 @@ If you use this toolset, and have ideas on how to make it even more usefull, ple
 
 Before submitting a Pull Request, please make sure that your modifications follow these guidelines :
 
- - Python code must be properly formated (use the [YAPF](https://github.com/google/yapf) formatter with `pep8` style
+ - Python code must be properly formated (use the [YAPF](https://github.com/google/yapf) formatter with `pep8` style)
  - New automated solvers must be crossplatform
  - Language specific tools must contain the name of the language (eg: MergeJavaImports)
  - Methods / Classes should have docstrings, and if possible unit tests
