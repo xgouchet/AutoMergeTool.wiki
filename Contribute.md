@@ -30,13 +30,14 @@ Before submitting a Pull Request, please make sure that your modifications follo
 
  - Python code must be properly formated (use the [YAPF](https://github.com/google/yapf) formatter with `pep8` style)
  - New automated solvers must be crossplatform
- - Language specific tools must contain the name of the language (eg: MergeJavaImports)
+ - Language specific solver must contain the name of the language (eg: java_imports), and be placed in the corresponding folder. Make sure that you also fill the `KNOWN_EXTENSIONS` dict in `amt.py`
+ - Generic solver must be placed in the `generics` folder
  - Methods / Classes should have docstrings, and if possible unit tests
  - Commit message must be [properly formatted](http://chris.beams.io/posts/git-commit/)
 
 ### Writing a new solver
 
-New solvers can be easily written in python by duplicating the `_ConflictSolverTemplate.py` and filling in the blanks.
+New solvers can be easily written in python by duplicating the `_templatesolver.py` and filling in the blanks.
 
 But python is not required so you can write new tools in any language you want, as long as it's crossplatform.
 

@@ -15,21 +15,21 @@ Update your git config, either the global `~/.gitconfig` or the `.git/config` fi
         tool = amt
         conflictstyle = diff3
     [mergetool "amt"]
-        cmd = /path/to/ArachneMergeTool.py -b "$BASE" -l "$LOCAL" -r "$REMOTE" -m "$MERGED"
+        cmd = /path/to/amt.py -b "$BASE" -l "$LOCAL" -r "$REMOTE" -m "$MERGED"
 
 Alternatively, you can just type the following in a shell prompt (ommit the `--global` to only set the configuration for the current repository) :
 
 
     $ git config --global merge.tool amt
     $ git config --global merge.conflictstyle diff3
-    $ git config --global mergetool.amt.cmd 'python /path/to/ArachneMergeTool.py -b "$BASE" -l "$LOCAL" -r "$REMOTE" -m "$MERGED"'
+    $ git config --global mergetool.amt.cmd 'python /path/to/amt.py -b "$BASE" -l "$LOCAL" -r "$REMOTE" -m "$MERGED"'
 
 
 ## Minimal AMT configuration
 
 AMT requires a minimal configuration. You can either use a global configuration file located in `~/.amtconfig` or one set in your reposiory's `.git` folder
 
-    [ArachneMergeTool]
+    [amt]
         tools = abc;xyz
 
 The above config will launch the `abc`, then `xyz` tool to solve any conflicted file. 

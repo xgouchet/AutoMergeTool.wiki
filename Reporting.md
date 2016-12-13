@@ -20,6 +20,6 @@ The report file for a file named `foo.ext` will be `foo.ext.xyz-report`.
 AMT automatically deletes report files when a when a conflict is successfully solved. If you want to keep the reports anyway,
 you can add the following configuration :
 
-    [ArachneMergeTool]
+    [amt]
         keepReport = true
 
