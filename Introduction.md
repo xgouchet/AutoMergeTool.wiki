@@ -1,6 +1,6 @@
 # Introduction
 
-ArachneMergeTool is a tool compatible with git to simplify the process of solving conflicts after a git merge, rebase or cherry-pick.
+AMT (standing for _AutomaticMergeTool_) is a tool compatible with git to simplify the process of solving conflicts after a git merge, rebase or cherry-pick.
 
 ## Feature
 

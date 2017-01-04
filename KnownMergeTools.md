@@ -8,6 +8,16 @@ External tools refer to 3rd party, usually manual, merge tools. They are known i
 
 ## Internal (Language agnostic)
 
+### Simplify Conflicts (`gen_simplify`)
+
+This tool will handle any conflict for which a large block of code is reported as a single conflict, by splitting it in smaller conflict which can be then each be solved by other tools. 
+It's reccomended to use this as the first tool in the `amt.tools` option.
+
+You can add the following options :
+
+ - **mergetool.gen_simplify.report** : sets the type of report (cf [Reporting](Reporting))
+ - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+
 ### Woven Conflicts (`gen_woven`)
 
 This tool will handle any conflict for which the local and remote modify different lines (eg: local modifies lines 1,2 and 5, remote modifies lines 3 and 4).
@@ -15,7 +25,8 @@ This tool will handle any conflict for which the local and remote modify differe
 You can add the following options :
 
  - **mergetool.gen_woven.report** : sets the type of report (cf [Reporting](Reporting))
-
+ - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+ - 
 ### Addition Conflicts (`gen_additions`)
 
 This tool will handle any conflict for which the local and remote versions add content in the same place.
@@ -24,6 +35,16 @@ You can add the following options :
 
  - **mergetool.gen_additions.order** : sets the preference when adding both sides; can be `remotefirst` (default), `localfirst`, or `ask`
  - **mergetool.gen_additions.report** : sets the type of report (cf [Reporting](Reporting))
+ - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+
+### Deletions Conflicts (`gen_deletions`)
+
+This tool will handle any conflict for which the local and remote versions both deleted the same content.
+
+You can add the following options :
+
+ - **mergetool.gen_deletions.report** : sets the type of report (cf [Reporting](Reporting))
+ - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
 
 ## Internal (Language specific)
 

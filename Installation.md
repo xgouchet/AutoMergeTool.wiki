@@ -17,6 +17,7 @@ Update your git config, either the global `~/.gitconfig` or the `.git/config` fi
     [mergetool "amt"]
         cmd = /path/to/amt.py -b "$BASE" -l "$LOCAL" -r "$REMOTE" -m "$MERGED"
 
+
 Alternatively, you can just type the following in a shell prompt (ommit the `--global` to only set the configuration for the current repository) :
 
 
@@ -27,10 +28,14 @@ Alternatively, you can just type the following in a shell prompt (ommit the `--g
 
 ## Minimal AMT configuration
 
-AMT requires a minimal configuration. You can either use a global configuration file located in `~/.amtconfig` or one set in your reposiory's `.git` folder
+AMT requires a minimal configuration. The most basic yet important one is to set the `amt.tools` option in your git config. 
 
     [amt]
         tools = abc;xyz
+        
+Alternatively, you can just type the following in a shell prompt (ommit the `--global` to only set the configuration for the current repository) :
+
+    $ git config --global amt.tools abc;xyz
 
 The above config will launch the `abc`, then `xyz` tool to solve any conflicted file. 
 
