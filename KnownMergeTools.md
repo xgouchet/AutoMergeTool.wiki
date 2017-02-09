@@ -25,7 +25,7 @@ This tool will handle any conflict for which the local and remote modify differe
 You can add the following options :
 
  - **mergetool.gen_woven.report** : sets the type of report (cf [Reporting](Reporting))
- - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+ - **mergetool.gen_woven.verbose** : when set to true, logs this solver's process in the console output.
  - 
 ### Addition Conflicts (`gen_additions`)
 
@@ -35,7 +35,8 @@ You can add the following options :
 
  - **mergetool.gen_additions.order** : sets the preference when adding both sides; can be `remotefirst` (default), `localfirst`, or `ask`
  - **mergetool.gen_additions.report** : sets the type of report (cf [Reporting](Reporting))
- - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+ - **mergetool.gen_additions.verbose** : when set to true, logs this solver's process in the console output.
+ - **mergetool.gen_additions.whitespace** : when set to true, treats replacement of whitespace and new lines as additions.
 
 ### Deletions Conflicts (`gen_deletions`)
 
@@ -44,7 +45,7 @@ This tool will handle any conflict for which the local and remote versions both 
 You can add the following options :
 
  - **mergetool.gen_deletions.report** : sets the type of report (cf [Reporting](Reporting))
- - **mergetool.gen_simplify.verbose** : when set to true, logs this solver's process in the console output.
+ - **mergetool.gen_deletions.verbose** : when set to true, logs this solver's process in the console output.
 
 ## Internal (Language specific)
 
