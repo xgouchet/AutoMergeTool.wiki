@@ -1,10 +1,57 @@
 # Configuration
 
+Please note that every configuration described here can be added either to your global `~/.gitconfig` file or to per-project `.git/config` files.
 
-## Custom mergetools
+# AMT 
 
-Configuring custom mergetool uses the exact same syntax as the one you're used to.For each merge tool, you can add the usual `path` to define the path where the tool is reachable,
-`cmd` to define yourself the parameters when launching the tool, and `trustExitCode` to let amt/git know that the tool will end with a non zero value if conflicts are not solved.
+## Conflict solvers
+
+The basic AMT configuration you need is set the list of solvers which will be applied, in order, on each conflicted file.
+
+When one of the solver solves the last conflict in the file, remaining solvers will be ignored.
+
+Usually it's a good practice to leave your preferred manual solver as the last in the tool chain. eg : 
+
+    [amt]
+        tools = gen_simplify;gen_additions;gen_deletions;meld
+
+## Additional options
+
+You can set the tool to verbose to log each which solvers are used on which conflict
+
+    [amt]
+        tools = ...
+        verbose = true
+
+The log of the process will then look like this : 
+
+     Normal merge conflict for 'src/main/Foo.java':
+      {local}: modified file
+      {remote}: modified file
+     [AMT] → Trying merge with gen_simplify
+     [AMT] ✗ gen_simplify didn't solve all conflicts
+     [AMT] → Trying merge with gen_additions
+     [AMT] ✗ gen_additions didn't solve all conflicts
+     [AMT] → Trying merge with gen_deletions
+     [AMT] ✗ Ignoring tool gen_deletions (unknown tool)
+     [AMT] → Trying merge with gen_woven
+     [AMT] ✓ gen_woven merged successfully
+
+## Keeping reports
+
+Most automatic solvers provided within AMT can output reports on solved and unsolved conflicts (see [Reporting](Reporting)). By default, AMT deletes all report files when all conflicts are solved. You can make AMT keep those reports even when the merge is a success. 
+
+    [amt]
+        tools = ...
+        keepReports = true
+
+# Internal solvers
+
+For a detailed list of all internal solvers, and how to configure them, see the [Known Merge Tools](KnownMergeTools) page.
+
+# Custom mergetools
+
+AMT knows a few common manual merge tools (see [Known Merge Tools](KnownMergeTools)), but if you want to use an unknown tool, you can configure it yourself. Configuring custom merge tools uses the exact same syntax as the one you're used to. For each merge tool, you can add the usual `path` to define the path where the tool is reachable, `cmd` to define yourself the parameters when launching the tool, and `trustExitCode` to let amt/git know that the tool will end with a non zero value if conflicts are not solved.
 
 Here's an example on how you can write those :
 

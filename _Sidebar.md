@@ -1,8 +1,8 @@
  * [Introduction](Introduction)
  * [Installation](Installation)
  * [Configuration and Usage](Configuration)
-
----
+ * [Known merge tools](KnownMergeTools)
+ * [Reporting](Reporting)
  * [Contribute](Contribute)
  * [Frequently Asked Questions](FAQ)
  * [Issues](https://github.com/xgouchet/ArachneMergeTool/issues)

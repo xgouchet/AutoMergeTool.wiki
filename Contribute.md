@@ -33,9 +33,9 @@ Before submitting a Pull Request, please make sure that your modifications follo
  - Methods / Classes should have docstrings, and if possible unit tests
  - Commit message must be [properly formatted](http://chris.beams.io/posts/git-commit/)
 
-### Writing a new solver
+## Writing a new solver
 
-New solvers can be easily written in python by duplicating the `template/gen_solver.py` and filling in the blanks. For a full explanation on how to write a conflict solver, read the [tutorial](SolverTutorial.md).
+New solvers can be easily written in python by duplicating the `template/gen_solver.py` and filling in the blanks.
 
 But python is not required so you can write new tools in any language you want, as long as it's crossplatform.
 

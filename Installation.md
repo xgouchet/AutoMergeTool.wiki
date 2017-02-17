@@ -2,10 +2,10 @@
 
 ## Clone the project
 
-Clone (or [download](https://github.com/xgouchet/ArachneMergeTool/archive/master.zip)) this project to an
-*appropriate* repository of your choice (eg : `/opt/ArachneMergeTool`)
+Clone (or [download](https://github.com/xgouchet/AutoMergeTool/archive/master.zip)) this project to an
+*appropriate* repository of your choice (eg : `/opt/AutoMergeTool`)
 
-    $ git clone https://github.com/xgouchet/ArachneMergeTool.git
+    $ git clone https://github.com/xgouchet/AutoMergeTool.git
 
 ## Configure git
 
@@ -39,10 +39,4 @@ Alternatively, you can just type the following in a shell prompt (ommit the `--g
 
 The above config will launch the `abc`, then `xyz` tool to solve any conflicted file. 
 
-AMT knows a few common manual merge tools (see [Known Merge Tools](KnownMergeTools)), but if you want to use an unknown tool, you can configure
-it yourself as you would in a git config file : 
-
-    [mergetool "custom"]
-        cmd = /path/to/custom --args $BASE $LOCAL $REMOTE $MERGED
-
-For more information, read the [Configuration page](Configuration), or see the official [Git Mergetool documentation](https://git-scm.com/docs/git-mergetool)
+*For more information, read the [Configuration page](Configuration), or see the official [Git Mergetool documentation](https://git-scm.com/docs/git-mergetool)*

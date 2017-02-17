@@ -2,7 +2,7 @@
 
 Most automated tools bundled in AMT have a report feature, that writes a report file next to conflicted files.
 
-To enable reporting, you only need to add the following lines in your `amtconfig` file (cf [Configuration](Configuration)).
+To enable reporting, you only need to add the following lines in your global `~/.gitconfig` file, or in your project's `.git/config` file.
 
     [mergetool "xyz"]
         report = none|solved|unsolved|full
@@ -15,10 +15,8 @@ The possible values are :
 
 The report file for a file named `foo.ext` will be `foo.ext.xyz-report`.
 
-## Configuration
 
-AMT automatically deletes report files when a when a conflict is successfully solved. If you want to keep the reports anyway,
-you can add the following configuration :
+*Note: AMT automatically deletes report files when a when a conflict is successfully solved. If you want to keep the reports anyway, you can add the following configuration :*
 
     [amt]
         keepReport = true
