@@ -26,7 +26,7 @@ You can add the following options :
 
  - **mergetool.gen_woven.report** : sets the type of report (cf [Reporting](Reporting))
  - **mergetool.gen_woven.verbose** : when set to true, logs this solver's process in the console output.
- - 
+
 ### Addition Conflicts (`gen_additions`)
 
 This tool will handle any conflict for which the local and remote versions add content in the same place.

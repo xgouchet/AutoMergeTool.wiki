@@ -31,12 +31,24 @@ Alternatively, you can just type the following in a shell prompt (ommit the `--g
 AMT requires a minimal configuration. The most basic yet important one is to set the `amt.tools` option in your git config. 
 
     [amt]
-        tools = abc;xyz
+        tools = gen_simplify;gen_additions;meld
         
 Alternatively, you can just type the following in a shell prompt (ommit the `--global` to only set the configuration for the current repository) :
 
-    $ git config --global amt.tools abc;xyz
+    $ git config --global amt.tools gen_simplify;gen_additions;gen_deletions;meld
 
-The above config will launch the `abc`, then `xyz` tool to solve any conflicted file. 
+The above config will launch the `gen_simplify`, then `gen_additions` tool to solve any conflicted file. If neither of those solve all conflicts, then the manual tool (here, `meld`) will be launched. 
+
+You can read the [Configuration](Configuration) page for more details on the configuration, and the [Known Merge Tools](KnownMergeTools) page for a list of available solvers.
+
+## Using AMT
+
+Now that AMT is configured, whenever you get a merge, rebase or cherry-pick conflict, you can use the following line to automatically solves conflicts.
+
+    $ git mergetool
+
+*Note that if you kept another tool as your main `mergetool`, you must add `--tool=amt` to this command.*
+
+---
 
 *For more information, read the [Configuration page](Configuration), or see the official [Git Mergetool documentation](https://git-scm.com/docs/git-mergetool)*
